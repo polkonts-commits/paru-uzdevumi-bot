@@ -33,9 +33,9 @@ TASKS = {
         ("Humors", "Katrs atdariniet otru desmit sekundes — draudzīgi un bez aizvainojuma."),
         ("18+", "Ja abi vēlaties, vienojieties par kādu jaunu skūpstu vai pieskārienu, ko izmēģināt."),
         ("18+", "Katrs nosauciet vienu lietu, kas jums šķiet pievilcīga otrā."),
-        ("18+", "Ja abiem ir ērti, nosūtiet viens otram privātu pikantu foto. Pirms fotografēšanas vienojieties par robežām; uzdevumu drīkst izlaist."),
+        ("18+", "Ja abi esat pilngadīgi un vēlaties, pārrunājiet, kādi romantiski žesti jums ir patīkami; attēlu sūtīšana nav nepieciešama."),
         ("18+", "Izrunājiet vienu intīmu vēlmi, ko abi labprāt apspriestu bez spiediena."),
-        ("18+", "Ja abi piekrītat, uzņemiet privātu, juteklisku video tikai viens otram. Neievietojiet to publiski; jebkurš var atteikties."),
+        ("18+", "Ja abi piekrītat, sarīkojiet privātu sarunu par tuvību; neveiciet ierakstu, un nevienam nav pienākuma dalīties ar attēliem."),
         ("18+", "Sarunājiet viens otram romantisku vai juteklisku pārsteigumu, kas abiem ir patīkams."),
     ],
     "attālināti": [
@@ -48,9 +48,9 @@ TASKS = {
         ("Izaicinājums", "Vienlaikus noskatieties vienu īsu video un pēc tam apmainieties ar iespaidiem."),
         ("Humors", "Nosūtiet smieklīgu pašbildi vai emocijzīmi, kas raksturo jūsu dienu."),
         ("Humors", "Katrs nosūtiet trīs emocijzīmes, kas raksturo otru, un paskaidrojiet izvēli."),
-        ("18+", "Ja abi vēlaties, nosūtiet partnerim privātu pikantu foto. Vispirms vienojieties par robežām; uzdevumu drīkst izlaist."),
+        ("18+", "Ja abi esat pilngadīgi un vēlaties, pārrunājiet, kādu flirtu katrs labprāt saņemtu; personisku attēlu sūtīšana nav vajadzīga."),
         ("18+", "Veiciet privātu videozvanu un katrs nosauciet vienu romantisku vai juteklisku vēlmi, ko gribētu apspriest."),
-        ("18+", "Ja abi skaidri piekrītat, nosūtiet partnerim privātu juteklisku video. Neviens nav spiests to darīt, un saturu nevajag pārsūtīt tālāk."),
+        ("18+", "Ja abi skaidri piekrītat, sarīkojiet privātu flirtējošu sarunu bez ierakstīšanas; jebkurš var atteikties vai mainīt tēmu."),
         ("18+", "Nosūtiet partnerim flirtējošu ziņu, kas liek viņam pasmaidīt."),
         ("18+", "Pastāstiet viens otram, kāds randiņš jums šķistu īpaši romantisks vai juteklisks."),
     ],
@@ -94,7 +94,7 @@ TASKS["kopā"].extend([
     ("18+", "Ja abi piekrītat, uzrakstiet viens otram pikantu, bet ne pārāk atklātu ziņu."),
     ("18+", "Katrs nosauciet vienu romantisku fantāziju, ko labprāt apspriestu; nav pienākuma to īstenot."),
     ("18+", "Vienojieties par drošu vārdu vai signālu, ar kuru jebkurš var apturēt intīmu izaicinājumu."),
-    ("18+", "Ja abi vēlaties, izvēlieties privātu foto izaicinājumu un pirms tam vienojieties, ko ir ērti sūtīt."),
+    ("18+", "Ja abi vēlaties, izvēlieties privātu komplimentu vai flirtējošas ziņas izaicinājumu; attēlu sūtīšana nav nepieciešama."),
     ("18+", "Sarunājiet intīmu randiņu, kurā abi varat jebkurā brīdī pateikt “nē” vai mainīt plānu."),
 ])
 
@@ -120,9 +120,9 @@ TASKS["attālināti"].extend([
     ("Humors", "Katrs uzrakstiet īsu ziņu tā, it kā jūs būtu ziņu diktori."),
     ("18+", "Ja abi vēlaties, nosūtiet privātu flirtējošu ziņu un ļaujiet partnerim atbildēt savā tempā."),
     ("18+", "Sarunājiet privātu videozvanu un pastāstiet, kas jums šķiet pievilcīgs otrā."),
-    ("18+", "Ja abiem ir ērti, nosūtiet privātu pikantu foto; vispirms vienojieties par robežām."),
+    ("18+", "Ja abiem ir ērti, pārrunājiet, kādas romantiskas ziņas katram patīk saņemt; foto nav jānosūta."),
     ("18+", "Katrs nosauciet vienu intīmu vēlmi, ko gribētu mierīgi pārrunāt."),
-    ("18+", "Ja abi skaidri piekrītat, nosūtiet viens otram privātu juteklisku video. Uzdevumu var izlaist, un saturu nedrīkst pārsūtīt bez atļaujas."),
+    ("18+", "Ja abi skaidri piekrītat, sarīkojiet privātu balss sarunu par romantiskām vēlmēm; neveiciet ierakstu un nepārsūtiet sarunas saturu."),
     ("18+", "Nosūtiet partnerim balss ziņu ar flirtējošu komplimentu."),
     ("18+", "Izrunājiet, kādas fotogrāfijas vai ziņas jums abiem ir patīkami saņemt un ko nevēlaties saņemt."),
     ("18+", "Izvēlieties attālinātu randiņu ar romantisku vai juteklisku noskaņu, kas abiem ir ērta."),
@@ -238,6 +238,51 @@ TASKS["attālināti"].extend([
 ])
 
 
+# Papildinājums 2026-12: jaunas idejas abiem režīmiem.
+# 18+ uzdevumi ir tikai sarunām un brīvprātīgām aktivitātēm; attēlu/video sūtīšana nav nepieciešama.
+TASKS["kopā"].extend([
+    ("Romantika", "Katrs izvēlieties vienu mazu uzmanības žestu, ko gribētu saņemt biežāk, un pasakiet to partnerim."),
+    ("Iepazīšanās", "Katrs nosauciet vienu situāciju, kurā jums visvieglāk sarunāties, un paskaidrojiet, kas to padara ērtu."),
+    ("Komunikācija", "Pārrunājiet, kā pamanāt, ka saruna kļūst saspringta, un ko katrs vēlētos darīt, lai paņemtu pauzi."),
+    ("Ikdiena", "Izvēlieties vienu ikdienas pienākumu, ko nākamreiz paveiksiet kopā, nevis sadalīsiet atsevišķi."),
+    ("Spēle", "Katrs nosauciet piecus vārdus, kas raksturotu jūsu ideālu sestdienu; salīdziniet sarakstus."),
+    ("Atmiņas", "Katrs izstāstiet par vietu, kur kopā esat bijuši un kuru labprāt apmeklētu vēlreiz, pievienojot vienu jaunu ideju šai vizītei."),
+    ("Kopīga nākotne", "Izvēlieties vienu vietējo pasākumu, izstādi vai tirgu, ko varētu apmeklēt, un noskaidrojiet tā datumu."),
+    ("Tuvība", "Katrs pasakiet, kāda veida palīdzība jums vislabāk noder, kad esat noguris: klusums, saruna vai praktisks atbalsts."),
+    ("Humors", "Izdomājiet viens otram supervaroņa vārdu un vienu smieklīgu spēju, kas raksturo partneri."),
+    ("Ikdiena", "Katrs pasakiet vienu lietu, kas šodien izdevās, un vienu lietu, ko rīt gribētu darīt citādi."),
+    ("Spēle", "Izspēlējiet 60 sekunžu vārdu ķēdi, kur katrs nākamais vārds sākas ar iepriekšējā pēdējo burtu."),
+    ("Komunikācija", "Katrs nosauciet vienu kopīgu noteikumu vai ieradumu, ko gribētu padarīt elastīgāku."),
+    ("Romantika", "Uzrakstiet katrs pa vienam teikumam, ko otrs varētu izlasīt grūtā dienā, un samainieties ar lapiņām."),
+    ("Izaicinājums", "Izvēlieties vienu nākamās nedēļas vakaru un ieplānojiet tajā 20 minūtes bez ekrāniem."),
+    ("18+", "Ja abi esat pilngadīgi un vēlaties, katrs pasakiet, kāda veida romantiska vai intīma tuvība šobrīd būtu patīkama; arī atteikums ir pieņemama atbilde."),
+    ("18+", "Pirms intīmas tēmas uzsākšanas vienojieties par signālu, ar kuru jebkurš var apturēt sarunu vai mainīt tēmu bez paskaidrojuma."),
+    ("18+", "Katrs nosauciet vienu robežu attiecībā uz pieskārieniem vai tuvību un vienu veidu, kā partneris var to respektēt."),
+    ("18+", "Ja abi piekrītat, ieplānojiet romantisku vakaru bez foto, video vai audio ierakstiem; jebkurš var mainīt plānu."),
+])
+
+TASKS["attālināti"].extend([
+    ("Romantika", "Nosūtiet partnerim īsu tekstu ar vienu detaļu, ko gaidāt nākamajā klātienes tikšanās reizē."),
+    ("Iepazīšanās", "Katrs aprakstiet vienu vietu savā ikdienas maršrutā, kur labprāt aizvestu partneri, kad būsiet kopā."),
+    ("Komunikācija", "Pirms zvana katrs nosūtiet vienu tēmu, par kuru šodien vēlaties parunāt, un vienu tēmu, ko labāk atlikt."),
+    ("Ikdiena", "Vienojieties par 15 minūšu laiku, kad abi noliksiet malā citus darbus, un pēc tam apmainieties ar vienu teikumu par sajūtām."),
+    ("Spēle", "Katrs pievienojiet vienu teikumu kopīgai atmiņai, līdz jums ir izveidots sešu teikumu stāsts."),
+    ("Izaicinājums", "Izvēlieties vienu tēmu un katrs atrodiet vienu interesantu faktu, ko vēlāk izstāstīt partnerim."),
+    ("Humors", "Ierakstiet 10 sekunžu audio kā sporta komentētājs, aprakstot pavisam parastu ikdienas darbību."),
+    ("Tuvība", "Pajautājiet, vai partnerim šobrīd vajadzīga saruna, klusums vai praktisks atbalsts; pieņemiet atbildi bez pierunāšanas."),
+    ("Iepazīšanās", "Katrs nosūtiet vienu lietu, ko šodien gribētu, lai partneris pamana jūsu ikdienā."),
+    ("Spēle", "Izvēlieties vienu emocijzīmi un izveidojiet no tās divu teikumu stāstu; partneris turpina ar nākamajiem diviem teikumiem."),
+    ("Iepazīšanās", "Katrs uzrakstiet vienu jautājumu, uz kuru var atbildēt tikai ar piemēru no savas bērnības."),
+    ("Ikdiena", "Nosūtiet viens otram foto ar priekšmetu, kas raksturo jūsu pašreizējo darba vai atpūtas vidi, neiekļaujot privātu informāciju."),
+    ("Izaicinājums", "Vienlaikus klausieties vienu un to pašu dabas skaņu ierakstu un katrs aprakstiet, kādu vietu tas jums liek iztēloties."),
+    ("Komunikācija", "Nosūtiet īsu ziņu, vai šovakar jums labāk derētu garāka saruna vai tikai īsa labas nakts ziņa."),
+    ("18+", "Pirms pikantas vai intīmas ziņas nosūtīšanas pajautājiet, vai partneris šobrīd vēlas šādu sarunu; klusums nav piekrišana."),
+    ("18+", "Katrs nosauciet, kāds saziņas veids romantiskā brīdī ir ērtāks — teksts, balss vai video; nekas nav jāieraksta."),
+    ("18+", "Vienojieties, ka personiskas ziņas, attēlus un zvanu saturu neierakstīsiet un nepārsūtīsiet bez atsevišķas skaidras atļaujas."),
+    ("18+", "Ja abi esat pilngadīgi un piekrītat, sarīkojiet flirtējošu attālinātu randiņu bez prasības sūtīt attēlus vai video; jebkurš var to pārtraukt."),
+])
+
+
 TASK_DEADLINE_HOURS = 24
 TASK_ISSUE_HOUR = 9
 
@@ -306,6 +351,23 @@ def normalize_daily_task_text(task_text):
     return " ".join(task_text.split()).casefold()
 
 
+def pair_has_adult_consent(pair):
+    """18+ uzdevumiem vajadzīgs abu partneru atsevišķs pilngadības un piekrišanas apstiprinājums."""
+    members = pair.get("members", [])
+    consents = pair.get("adult_consent", {})
+    if not isinstance(members, list) or len(members) != 2 or not isinstance(consents, dict):
+        return False
+    for member_id in members:
+        consent = consents.get(str(member_id))
+        if (
+            not isinstance(consent, dict)
+            or consent.get("adult_confirmed") is not True
+            or consent.get("consented") is not True
+        ):
+            return False
+    return True
+
+
 def choose_task_for_pair(pair):
     """Izvēlas Daily uzdevumu bez atkārtošanas līdz attiecīgā režīma cikla beigām."""
     mode = pair.get("task_mode", "random")
@@ -321,6 +383,10 @@ def choose_task_for_pair(pair):
         ]
     else:
         available = list(TASKS[mode])
+
+    # 18+ uzdevumi ir pieejami tikai pēc abu partneru atsevišķas piekrišanas.
+    if not pair_has_adult_consent(pair):
+        available = [item for item in available if item[0] != "18+"]
 
     # Atbalsta gan pašreizējo vēstures formātu, gan vecākus ierakstus,
     # kuros uzdevuma teksts var būt saglabāts ar citu atslēgu.
@@ -1082,6 +1148,7 @@ class PairInvite(discord.ui.View):
                 "Komandas:\n"
                 "• /task — publicē šodienas uzdevumu\n"
                 "• /task_mode — izvēlies kopā, attālināti vai nejauši\n"
+                "• /18plus — abi partneri atsevišķi apstiprina vai atsauc 18+ uzdevumu piekrišanu\\n"
                 "• /answer — iesniedz rakstisku atbildi, ja uzdevumam tā noder\n"
                 "• /task_proof — pievieno izvēles pierādījumu (foto uzdevumam attēlu)\n"
                 "• Katrs nospiediet uzdevuma ziņā **Atzīmēt izpildītu**\n"
@@ -1669,6 +1736,11 @@ def build_daily_task_embed(pair: dict) -> discord.Embed:
         ),
         color=discord.Color.from_rgb(232, 67, 147),
     )
+    if pair.get("task_category") == "18+":
+        embed.description = (embed.description or "") + (
+            "\n\n🔞 **18+ uzdevums** — tas ir brīvprātīgs. Jebkurš partneris var atteikties "
+            "vai apstāties; neveidojiet un nepārsūtiet personiskus ierakstus bez atsevišķas skaidras piekrišanas."
+        )
     embed.add_field(
         name="🏷️ Kategorija",
         value=pair.get("task_category", "Izaicinājums"),
@@ -1684,6 +1756,38 @@ def build_daily_task_embed(pair: dict) -> discord.Embed:
         )
     embed.set_footer(text="Pāru Uzdevumi • Nākamais uzdevums plkst. 09.00 pēc Latvijas laika")
     return embed
+
+
+async def redact_cancelled_adult_task_message(channel, old_task_text):
+    """Paslēpj iepriekš publicēto 18+ uzdevumu pēc piekrišanas atsaukšanas."""
+    if channel is None or not hasattr(channel, "history") or bot.user is None:
+        return False
+    try:
+        async for message in channel.history(limit=100):
+            if message.author.id != bot.user.id or not message.embeds:
+                continue
+            current_embed = message.embeds[0]
+            if current_embed.title != "💞 ŠODIENAS PĀRA UZDEVUMS":
+                continue
+            if not (current_embed.description or "").startswith(old_task_text):
+                continue
+            cancelled_embed = discord.Embed(
+                title="🔒 18+ UZDEVUMS ATCELTS",
+                description=(
+                    "Šis uzdevums vairs nav aktīvs, jo viens no partneriem atsauca piekrišanu. "
+                    "Tas nav jāizpilda."
+                ),
+                color=discord.Color.dark_grey(),
+            )
+            await message.edit(
+                embed=cancelled_embed,
+                view=None,
+                allowed_mentions=discord.AllowedMentions.none(),
+            )
+            return True
+    except discord.HTTPException as error:
+        print(f"Neizdevās atcelt iepriekšējo 18+ uzdevuma ziņu: {error}")
+    return False
 
 
 class AnswerView(discord.ui.View):
@@ -2293,6 +2397,125 @@ async def premium(interaction: discord.Interaction):
 
 
 @bot.tree.command(
+    name="18plus",
+    description="Apstiprini vai atsauc piekrišanu 18+ uzdevumiem",
+)
+@app_commands.describe(darbiba="Izvēlies, vai apstiprināt vai atsaukt piekrišanu")
+@app_commands.choices(darbiba=[
+    app_commands.Choice(name="Piekrist — apstiprinu, ka esmu 18+", value="piekrist"),
+    app_commands.Choice(name="Atsaukt piekrišanu", value="atsaukt"),
+])
+async def adult_consent(interaction: discord.Interaction, darbiba: str):
+    _, pair = get_pair_for_user(interaction.user.id, interaction.guild_id)
+    if not pair or not user_is_in_guild_pair(interaction, pair):
+        await interaction.response.send_message(
+            "Šo komandu vari izmantot tikai sava pāra Discord serverī.",
+            ephemeral=True,
+        )
+        return
+
+    now = datetime.now(LATVIA_TZ)
+    user_key = str(interaction.user.id)
+    consents = pair.setdefault("adult_consent", {})
+
+    if darbiba == "piekrist":
+        consents[user_key] = {
+            "adult_confirmed": True,
+            "consented": True,
+            "updated_at": now.isoformat(),
+        }
+        try:
+            save_data()
+        except OSError as error:
+            print(f"Neizdevās saglabāt 18+ piekrišanu: {error}")
+            await interaction.response.send_message(
+                "Piekrišanu neizdevās saglabāt. Mēģini vēlreiz.",
+                ephemeral=True,
+            )
+            return
+
+        if pair_has_adult_consent(pair):
+            await interaction.response.send_message(
+                "🔞 Abi partneri ir atsevišķi apstiprinājuši, ka ir pilngadīgi un piekrīt 18+ uzdevumiem. "
+                "Tie var tikt atlasīti turpmākajos uzdevumos. Jebkurš no jums jebkurā brīdī var atsaukt piekrišanu.",
+                ephemeral=True,
+            )
+        else:
+            await interaction.response.send_message(
+                "Tavs apstiprinājums ir saglabāts. 18+ uzdevumi paliek izslēgti, līdz partneris pats "
+                "izpilda /18plus un apstiprina savu pilngadību un piekrišanu.",
+                ephemeral=True,
+            )
+        return
+
+    consents[user_key] = {
+        "adult_confirmed": False,
+        "consented": False,
+        "updated_at": now.isoformat(),
+    }
+
+    cancelled_current_task = False
+    old_task_text = pair.get("task_text", "")
+    if pair.get("task_category") == "18+" and not pair_has_adult_consent(pair):
+        old_issued = task_issued_at(pair)
+        old_deadline = task_deadline_at(pair)
+        archive_current_task(pair, expired=False)
+        if pair.get("history"):
+            pair["history"][-1]["cancelled_by_adult_consent"] = True
+        cancelled_current_task = assign_new_task(pair, old_issued or now)
+        if cancelled_current_task and old_deadline is not None:
+            pair["task_deadline_at"] = old_deadline.isoformat()
+
+    try:
+        save_data()
+    except OSError as error:
+        print(f"Neizdevās saglabāt 18+ piekrišanas atsaukšanu: {error}")
+        await interaction.response.send_message(
+            "Piekrišanas atsaukšanu neizdevās saglabāt. Mēģini vēlreiz.",
+            ephemeral=True,
+        )
+        return
+
+    if cancelled_current_task:
+        channel = await fetch_guild_channel(
+            interaction.guild,
+            pair.get("tasks_channel_id"),
+        )
+        if channel is not None and hasattr(channel, "send"):
+            redacted = await redact_cancelled_adult_task_message(channel, old_task_text)
+            if not redacted:
+                try:
+                    await channel.send(
+                        "🔒 Iepriekšējais 18+ uzdevums ir atcelts, jo viens no partneriem atsauca piekrišanu. "
+                        "Tas nav jāizpilda. Zemāk ir parasts uzdevums.",
+                        allowed_mentions=discord.AllowedMentions.none(),
+                    )
+                except discord.HTTPException as error:
+                    print(f"Neizdevās publicēt 18+ uzdevuma atcelšanas paziņojumu: {error}")
+            try:
+                await channel.send(
+                    embed=build_daily_task_embed(pair),
+                    view=AnswerView(),
+                    allowed_mentions=discord.AllowedMentions.none(),
+                )
+                pair["task_sent_date"] = today_string()
+                pair["task_sent_at"] = now.isoformat()
+                save_data()
+            except (discord.HTTPException, OSError) as error:
+                print(f"Neizdevās publicēt aizvietojošo uzdevumu pēc 18+ piekrišanas atsaukšanas: {error}")
+
+    await interaction.response.send_message(
+        "Piekrišana 18+ uzdevumiem ir atsaukta. Turpmāk tie netiks atlasīti, kamēr abi partneri "
+        "no jauna atsevišķi neapstiprinās pilngadību un piekrišanu."
+        + (
+            " Pašreizējais 18+ uzdevums ir atcelts un aizstāts ar parastu uzdevumu."
+            if cancelled_current_task else ""
+        ),
+        ephemeral=True,
+    )
+
+
+@bot.tree.command(
     name="random_quest",
     description="Pieprasi papildu nejaušu pāra uzdevumu (Premium)",
 )
@@ -2330,12 +2553,20 @@ async def random_quest(
         return
 
     mode = pair.get("task_mode", "random")
+    adult_enabled = pair_has_adult_consent(pair)
+    if kategorija == "18+" and not adult_enabled:
+        await interaction.response.send_message(
+            "🔒 18+ uzdevumi ir bloķēti. Abiem partneriem atsevišķi jāapstiprina pilngadība un piekrišana ar /18plus.",
+            ephemeral=True,
+        )
+        return
     groups = [TASKS[mode]] if mode in TASKS else list(TASKS.values())
     available = [
         (category, task_text)
         for group in groups
         for category, task_text in group
-        if kategorija == "Nejauši" or not kategorija or category == kategorija
+        if (kategorija == "Nejauši" or not kategorija or category == kategorija)
+        and (category != "18+" or adult_enabled)
     ]
     if not available:
         await interaction.response.send_message(
@@ -2354,6 +2585,11 @@ async def random_quest(
         ),
         color=discord.Color.from_rgb(232, 67, 147),
     )
+    if category == "18+":
+        embed.description += (
+            "\n\n🔞 **18+ uzdevums** — tas ir brīvprātīgs. Jebkurš partneris var atteikties "
+            "vai apstāties; neveidojiet un nepārsūtiet personiskus ierakstus bez atsevišķas skaidras piekrišanas."
+        )
     embed.add_field(name="🏷️ Kategorija", value=category, inline=True)
     embed.add_field(name="🎯 Režīms", value=MODE_LABELS.get(mode, MODE_LABELS["random"]), inline=True)
     embed.set_footer(text="Pāru Uzdevumi Premium")
@@ -3158,6 +3394,11 @@ async def help_command(interaction: discord.Interaction):
     embed.add_field(
         name="/task_mode",
         value="Ļauj izvēlēties uzdevumu režīmu: kopā, attālināti vai nejauši.",
+        inline=False,
+    )
+    embed.add_field(
+        name="/18plus",
+        value="Katrs partneris atsevišķi apstiprina pilngadību un piekrišanu 18+ uzdevumiem vai atsauc piekrišanu.",
         inline=False,
     )
     embed.add_field(
