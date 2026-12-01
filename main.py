@@ -1148,7 +1148,7 @@ class PairInvite(discord.ui.View):
                 "Komandas:\n"
                 "• /task — publicē šodienas uzdevumu\n"
                 "• /task_mode — izvēlies kopā, attālināti vai nejauši\n"
-                "• /18plus — abi partneri atsevišķi apstiprina vai atsauc 18+ uzdevumu piekrišanu\\n"
+                "• /18plus — abi partneri atsevišķi apstiprina vai atsauc 18+ uzdevumu piekrišanu\n"
                 "• /answer — iesniedz rakstisku atbildi, ja uzdevumam tā noder\n"
                 "• /task_proof — pievieno izvēles pierādījumu (foto uzdevumam attēlu)\n"
                 "• Katrs nospiediet uzdevuma ziņā **Atzīmēt izpildītu**\n"
@@ -2402,7 +2402,7 @@ async def premium(interaction: discord.Interaction):
 )
 @app_commands.describe(darbiba="Izvēlies, vai apstiprināt vai atsaukt piekrišanu")
 @app_commands.choices(darbiba=[
-    app_commands.Choice(name="Piekrist — apstiprinu, ka esmu 18+", value="piekrist"),
+    app_commands.Choice(name="Piekrist — pašapliecinu, ka esmu 18+", value="piekrist"),
     app_commands.Choice(name="Atsaukt piekrišanu", value="atsaukt"),
 ])
 async def adult_consent(interaction: discord.Interaction, darbiba: str):
@@ -2436,13 +2436,13 @@ async def adult_consent(interaction: discord.Interaction, darbiba: str):
 
         if pair_has_adult_consent(pair):
             await interaction.response.send_message(
-                "🔞 Abi partneri ir atsevišķi apstiprinājuši, ka ir pilngadīgi un piekrīt 18+ uzdevumiem. "
+                "🔞 Abi partneri ir atsevišķi pašapliecinājuši, ka ir vismaz 18 gadus veci, un piekrituši 18+ uzdevumiem. Vecums netiek neatkarīgi pārbaudīts. "
                 "Tie var tikt atlasīti turpmākajos uzdevumos. Jebkurš no jums jebkurā brīdī var atsaukt piekrišanu.",
                 ephemeral=True,
             )
         else:
             await interaction.response.send_message(
-                "Tavs apstiprinājums ir saglabāts. 18+ uzdevumi paliek izslēgti, līdz partneris pats "
+                "Tavs pašapliecinājums ir saglabāts. Vecums netiek neatkarīgi pārbaudīts. 18+ uzdevumi paliek izslēgti, līdz partneris pats "
                 "izpilda /18plus un apstiprina savu pilngadību un piekrišanu.",
                 ephemeral=True,
             )
@@ -3398,7 +3398,7 @@ async def help_command(interaction: discord.Interaction):
     )
     embed.add_field(
         name="/18plus",
-        value="Katrs partneris atsevišķi apstiprina pilngadību un piekrišanu 18+ uzdevumiem vai atsauc piekrišanu.",
+        value="Katrs partneris atsevišķi pašapliecina 18+ statusu un piekrīt 18+ uzdevumiem vai atsauc piekrišanu.",
         inline=False,
     )
     embed.add_field(
