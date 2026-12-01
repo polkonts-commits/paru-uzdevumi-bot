@@ -6,6 +6,7 @@ Discord bots pāru izveidei, privātām istabām, ikdienas uzdevumiem un atbilž
 
 - `/pair_invite` — uzaicina servera dalībnieku izveidot pāri.
 - `/task` — parāda pašreizējo uzdevumu vai izsniedz pirmo uzdevumu pārim.
+- `/18plus` — katrs partneris atsevišķi pašapliecina, ka ir vismaz 18 gadus vecs, un apstiprina vai atsauc piekrišanu 18+ uzdevumiem.
 - Jauns uzdevums tiek izsūtīts katru dienu **plkst. 09.00 pēc Latvijas laika**.
 - Atbildes un izpildes apstiprinājumus var iesniegt līdz nākamajai plkst. 09.00. Ja abi uzdevumu pabeidz agrāk, izsūtīšanas laiks nemainās.
 - Plkst. 09.00 iepriekšējais uzdevums nonāk vēsturē un tiek izsūtīts nākamais. Nepabeigtais uzdevums un tā statuss tiek saglabāts vēsturē.
@@ -51,6 +52,14 @@ Nepieciešams Python 3.10 vai jaunāks.
 - Funkcija reaģē tikai uz tiešu bota pieminējumu servera ziņā. Tā neanalizē visas čata ziņas.
 - Šai funkcijai nav jāieslēdz **Message Content Intent**; Discord nodrošina ziņas informāciju gadījumos, kad bots ir pieminēts.
 - Botam vajadzīga atļauja **View Channels** un **Send Messages** attiecīgajā kanālā.
+
+## 18+ uzdevumu piekrišana un privātums
+
+- 18+ uzdevumi pēc noklusējuma ir izslēgti.
+- Katram partnerim atsevišķi jāizpilda `/18plus` un jāizvēlas piekrišana; viens partneris nevar piekrist otra vietā.
+- Ar `/18plus` var jebkurā brīdī atsaukt piekrišanu. Ja aktīvs 18+ uzdevums, tas tiek atcelts un aizstāts ar parastu uzdevumu.
+- 18+ idejas neprasa sūtīt intīmus foto vai video un neveicina personisku ierakstu veidošanu vai pārsūtīšanu.
+- Pilngadība tiek pašapliecināta; bots to neatkarīgi nepārbauda. Neizmanto 18+ uzdevumus, ja neesi pilngadīgs vai nejūties ērti.
 
 ## Datu glabāšana
 
