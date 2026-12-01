@@ -2459,6 +2459,20 @@ async def adult_consent(interaction: discord.Interaction, darbiba: str):
     if pair.get("task_category") == "18+" and not pair_has_adult_consent(pair):
         old_issued = task_issued_at(pair)
         old_deadline = task_deadline_at(pair)
+
+        # Pēc piekrišanas atsaukšanas dzēšam šī 18+ uzdevuma privātos pierādījumus.
+        proof_dir = (DATA_FILE.parent / "private_proofs").resolve()
+        for proof in pair.get("task_proofs", {}).values():
+            if isinstance(proof, dict) and proof.get("file_path"):
+                try:
+                    proof_path = Path(proof["file_path"]).resolve()
+                    if proof_path.parent == proof_dir:
+                        proof_path.unlink(missing_ok=True)
+                except OSError as error:
+                    print(f"Neizdevās dzēst atceltā 18+ uzdevuma privāto pierādījumu: {error}")
+        pair["task_proofs"] = {}
+        pair["task_proofs_delivery"] = {}
+
         archive_current_task(pair, expired=False)
         if pair.get("history"):
             pair["history"][-1]["cancelled_by_adult_consent"] = True
